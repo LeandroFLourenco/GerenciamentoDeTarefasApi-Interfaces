@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Aplicattion/Aplicattion.csproj" />
+  <Project Path="ClassLibrary1/Domain.csproj" />
+  <Project Path="Infrastructure/Infrastructure.csproj" />
+  <Project Path="WebApplication1/APIGerenciamentoTarefas.csproj" />
+</Solution>

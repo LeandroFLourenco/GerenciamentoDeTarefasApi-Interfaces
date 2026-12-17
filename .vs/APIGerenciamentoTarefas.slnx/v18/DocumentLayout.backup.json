@@ -1,0 +1,174 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\leandrolourenco\\Desktop\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5851EA-443B-B1F4-50D3-F622A64C102B}|WebApplication1\\APIGerenciamentoTarefas.csproj|c:\\users\\leandrolourenco\\desktop\\webapplication1\\webapplication1\\controllers\\tarefacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC5851EA-443B-B1F4-50D3-F622A64C102B}|WebApplication1\\APIGerenciamentoTarefas.csproj|solutionrelative:webapplication1\\controllers\\tarefacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92E4273-2176-EF03-224E-3F40BBFF6572}|Aplicattion\\Aplicattion.csproj|c:\\users\\leandrolourenco\\desktop\\webapplication1\\aplicattion\\usecase\\listarativasusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92E4273-2176-EF03-224E-3F40BBFF6572}|Aplicattion\\Aplicattion.csproj|solutionrelative:aplicattion\\usecase\\listarativasusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\users\\leandrolourenco\\desktop\\webapplication1\\infrastructure\\repository\\tarefarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repository\\tarefarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92E4273-2176-EF03-224E-3F40BBFF6572}|Aplicattion\\Aplicattion.csproj|c:\\users\\leandrolourenco\\desktop\\webapplication1\\aplicattion\\repository\\itarefarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92E4273-2176-EF03-224E-3F40BBFF6572}|Aplicattion\\Aplicattion.csproj|solutionrelative:aplicattion\\repository\\itarefarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92E4273-2176-EF03-224E-3F40BBFF6572}|Aplicattion\\Aplicattion.csproj|c:\\users\\leandrolourenco\\desktop\\webapplication1\\aplicattion\\usecase\\iusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92E4273-2176-EF03-224E-3F40BBFF6572}|Aplicattion\\Aplicattion.csproj|solutionrelative:aplicattion\\usecase\\iusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92E4273-2176-EF03-224E-3F40BBFF6572}|Aplicattion\\Aplicattion.csproj|c:\\users\\leandrolourenco\\desktop\\webapplication1\\aplicattion\\usecase\\obtertarefaporidusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92E4273-2176-EF03-224E-3F40BBFF6572}|Aplicattion\\Aplicattion.csproj|solutionrelative:aplicattion\\usecase\\obtertarefaporidusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92E4273-2176-EF03-224E-3F40BBFF6572}|Aplicattion\\Aplicattion.csproj|c:\\users\\leandrolourenco\\desktop\\webapplication1\\aplicattion\\usecase\\criartarefausecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92E4273-2176-EF03-224E-3F40BBFF6572}|Aplicattion\\Aplicattion.csproj|solutionrelative:aplicattion\\usecase\\criartarefausecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7FEC084-2F10-A504-BB49-1AC1D40C5909}|ClassLibrary1\\Domain.csproj|c:\\users\\leandrolourenco\\desktop\\webapplication1\\classlibrary1\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7FEC084-2F10-A504-BB49-1AC1D40C5909}|ClassLibrary1\\Domain.csproj|solutionrelative:classlibrary1\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7FEC084-2F10-A504-BB49-1AC1D40C5909}|ClassLibrary1\\Domain.csproj|c:\\users\\leandrolourenco\\desktop\\webapplication1\\classlibrary1\\tarefa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7FEC084-2F10-A504-BB49-1AC1D40C5909}|ClassLibrary1\\Domain.csproj|solutionrelative:classlibrary1\\tarefa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ListarAtivasUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\leandrolourenco\\Desktop\\WebApplication1\\Aplicattion\\UseCase\\ListarAtivasUseCase.cs",
+              "RelativeDocumentMoniker": "Aplicattion\\UseCase\\ListarAtivasUseCase.cs",
+              "ToolTip": "C:\\Users\\leandrolourenco\\Desktop\\WebApplication1\\Aplicattion\\UseCase\\ListarAtivasUseCase.cs",
+              "RelativeToolTip": "Aplicattion\\UseCase\\ListarAtivasUseCase.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T15:36:37.715Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TarefaController.cs",
+              "DocumentMoniker": "C:\\Users\\leandrolourenco\\Desktop\\WebApplication1\\WebApplication1\\Controllers\\TarefaController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\TarefaController.cs",
+              "ToolTip": "C:\\Users\\leandrolourenco\\Desktop\\WebApplication1\\WebApplication1\\Controllers\\TarefaController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\TarefaController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAowA8AAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T15:31:53.579Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TarefaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\leandrolourenco\\Desktop\\WebApplication1\\Infrastructure\\Repository\\TarefaRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repository\\TarefaRepository.cs",
+              "ToolTip": "C:\\Users\\leandrolourenco\\Desktop\\WebApplication1\\Infrastructure\\Repository\\TarefaRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repository\\TarefaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:51:46.714Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ITarefaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\leandrolourenco\\Desktop\\WebApplication1\\Aplicattion\\Repository\\ITarefaRepository.cs",
+              "RelativeDocumentMoniker": "Aplicattion\\Repository\\ITarefaRepository.cs",
+              "ToolTip": "C:\\Users\\leandrolourenco\\Desktop\\WebApplication1\\Aplicattion\\Repository\\ITarefaRepository.cs",
+              "RelativeToolTip": "Aplicattion\\Repository\\ITarefaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:49:58.1Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\leandrolourenco\\Desktop\\WebApplication1\\Aplicattion\\UseCase\\IUseCase.cs",
+              "RelativeDocumentMoniker": "Aplicattion\\UseCase\\IUseCase.cs",
+              "ToolTip": "C:\\Users\\leandrolourenco\\Desktop\\WebApplication1\\Aplicattion\\UseCase\\IUseCase.cs",
+              "RelativeToolTip": "Aplicattion\\UseCase\\IUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:31:06.925Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ObterTarefaPorIdUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\leandrolourenco\\Desktop\\WebApplication1\\Aplicattion\\UseCase\\ObterTarefaPorIdUseCase.cs",
+              "RelativeDocumentMoniker": "Aplicattion\\UseCase\\ObterTarefaPorIdUseCase.cs",
+              "ToolTip": "C:\\Users\\leandrolourenco\\Desktop\\WebApplication1\\Aplicattion\\UseCase\\ObterTarefaPorIdUseCase.cs",
+              "RelativeToolTip": "Aplicattion\\UseCase\\ObterTarefaPorIdUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T13:49:39.282Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CriarTarefaUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\leandrolourenco\\Desktop\\WebApplication1\\Aplicattion\\UseCase\\CriarTarefaUseCase.cs",
+              "RelativeDocumentMoniker": "Aplicattion\\UseCase\\CriarTarefaUseCase.cs",
+              "ToolTip": "C:\\Users\\leandrolourenco\\Desktop\\WebApplication1\\Aplicattion\\UseCase\\CriarTarefaUseCase.cs",
+              "RelativeToolTip": "Aplicattion\\UseCase\\CriarTarefaUseCase.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:24:33.044Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Status.cs",
+              "DocumentMoniker": "C:\\Users\\leandrolourenco\\Desktop\\WebApplication1\\ClassLibrary1\\Status.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1\\Status.cs",
+              "ToolTip": "C:\\Users\\leandrolourenco\\Desktop\\WebApplication1\\ClassLibrary1\\Status.cs",
+              "RelativeToolTip": "ClassLibrary1\\Status.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:21:26.911Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Tarefa.cs",
+              "DocumentMoniker": "C:\\Users\\leandrolourenco\\Desktop\\WebApplication1\\ClassLibrary1\\Tarefa.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1\\Tarefa.cs",
+              "ToolTip": "C:\\Users\\leandrolourenco\\Desktop\\WebApplication1\\ClassLibrary1\\Tarefa.cs",
+              "RelativeToolTip": "ClassLibrary1\\Tarefa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:03:56.451Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
